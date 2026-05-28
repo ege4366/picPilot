@@ -1,0 +1,11 @@
+services:
+  photoai-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/app
+    working_dir: /app
+    entrypoint: []
+    environment:
+      - PYTHONUNBUFFERED=1
